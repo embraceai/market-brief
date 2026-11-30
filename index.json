@@ -2,6 +2,131 @@
  "schema": "brief-index/2",
  "briefs": [
   {
+   "id": "2026-11-30-0643-must",
+   "run": "2026-11-30-0643",
+   "kind": "must",
+   "title": "Must-know",
+   "file": "briefs/2026-11-30-0643-must.json",
+   "generatedAt": "2026-11-30T14:43:22.503Z",
+   "slot": "6:43 AM",
+   "count": 8,
+   "newCount": 0,
+   "dirs": {
+    "up": 4,
+    "down": 4,
+    "mixed": 0
+   },
+   "headline": "Trump publicly claims credit for Huang's Nov 23 return; probes still open",
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": -1.8007841052561684
+    },
+    {
+     "t": "SPX",
+     "pct": 0.39410811114506794
+    },
+    {
+     "t": "NDX",
+     "pct": 0.7665869115352666
+    },
+    {
+     "t": "DJI",
+     "pct": 0.2301529061383442
+    },
+    {
+     "t": "0981.HK",
+     "pct": 4.307116104868922
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-0643-setups",
+   "run": "2026-11-30-0643",
+   "kind": "setups",
+   "title": "Setups to research",
+   "file": "briefs/2026-11-30-0643-setups.json",
+   "generatedAt": "2026-11-30T14:43:22.503Z",
+   "slot": "6:43 AM",
+   "count": 10,
+   "newCount": 0,
+   "dirs": {
+    "up": 3,
+    "down": 5,
+    "mixed": 2
+   },
+   "headline": "Bullish consensus on ANT",
+   "tickers": [
+    {
+     "t": "WMT",
+     "pct": -2.155787576053485
+    },
+    {
+     "t": "DJI",
+     "pct": 0.2301529061383442
+    },
+    {
+     "t": "WLFI",
+     "pct": null
+    },
+    {
+     "t": "NVDA",
+     "pct": -1.8007841052561684
+    },
+    {
+     "t": "CL",
+     "pct": 1.8777082330284092
+    },
+    {
+     "t": "AMZN",
+     "pct": 1.0821659058712418
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-0643-alpha",
+   "run": "2026-11-30-0643",
+   "kind": "alpha",
+   "title": "Alpha board",
+   "file": "briefs/2026-11-30-0643-alpha.json",
+   "generatedAt": "2026-11-30T14:43:22.503Z",
+   "slot": "6:43 AM",
+   "count": 6,
+   "newCount": 0,
+   "dirs": {
+    "up": 3,
+    "down": 0,
+    "mixed": 3
+   },
+   "headline": "Edge sits where fundamentals and price split: memory, aluminum and holiday spending against a CTA-driven, still-fragile tape",
+   "tickers": [
+    {
+     "t": "ALI",
+     "pct": null
+    },
+    {
+     "t": "AA",
+     "pct": -0.288977569836257
+    },
+    {
+     "t": "CENX",
+     "pct": 1.6762452107279648
+    },
+    {
+     "t": "MU",
+     "pct": 6.308060901151548
+    },
+    {
+     "t": "SKHY",
+     "pct": 7.0711297071129735
+    },
+    {
+     "t": "SPX",
+     "pct": 0.39410811114506794
+    }
+   ]
+  },
+  {
    "id": "2026-11-29-1143-must",
    "run": "2026-11-29-1143",
    "kind": "must",
@@ -932,5 +1057,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-29T19:43:20.483Z"
+ "updatedAt": "2026-11-30T14:43:22.503Z"
 }
