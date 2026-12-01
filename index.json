@@ -2,6 +2,131 @@
  "schema": "brief-index/2",
  "briefs": [
   {
+   "id": "2026-11-30-1652-must",
+   "run": "2026-11-30-1652",
+   "kind": "must",
+   "title": "Must-know",
+   "file": "briefs/2026-11-30-1652-must.json",
+   "generatedAt": "2026-12-01T00:52:45.775Z",
+   "slot": "4:52 PM",
+   "count": 8,
+   "newCount": 0,
+   "dirs": {
+    "up": 4,
+    "down": 4,
+    "mixed": 0
+   },
+   "headline": "Trump publicly claims credit for Huang's Nov 23 return; probes still open",
+   "tickers": [
+    {
+     "t": "NVDA",
+     "pct": 1.3688617183866052
+    },
+    {
+     "t": "SPX",
+     "pct": 0.647345868236884
+    },
+    {
+     "t": "NDX",
+     "pct": 1.26857017609076
+    },
+    {
+     "t": "DJI",
+     "pct": 0.09609070931447851
+    },
+    {
+     "t": "0981.HK",
+     "pct": 4.307116104868922
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-1652-setups",
+   "run": "2026-11-30-1652",
+   "kind": "setups",
+   "title": "Setups to research",
+   "file": "briefs/2026-11-30-1652-setups.json",
+   "generatedAt": "2026-12-01T00:52:45.775Z",
+   "slot": "4:52 PM",
+   "count": 10,
+   "newCount": 0,
+   "dirs": {
+    "up": 3,
+    "down": 5,
+    "mixed": 2
+   },
+   "headline": "Bullish consensus on ANT",
+   "tickers": [
+    {
+     "t": "WMT",
+     "pct": -2.328551040336509
+    },
+    {
+     "t": "DJI",
+     "pct": 0.09609070931447851
+    },
+    {
+     "t": "WLFI",
+     "pct": null
+    },
+    {
+     "t": "NVDA",
+     "pct": 1.3688617183866052
+    },
+    {
+     "t": "CL",
+     "pct": 0.1577669902912566
+    },
+    {
+     "t": "AMZN",
+     "pct": 1.8180387218636882
+    }
+   ]
+  },
+  {
+   "id": "2026-11-30-1652-alpha",
+   "run": "2026-11-30-1652",
+   "kind": "alpha",
+   "title": "Alpha board",
+   "file": "briefs/2026-11-30-1652-alpha.json",
+   "generatedAt": "2026-12-01T00:52:45.775Z",
+   "slot": "4:52 PM",
+   "count": 5,
+   "newCount": 4,
+   "dirs": {
+    "up": 2,
+    "down": 0,
+    "mixed": 3
+   },
+   "headline": "Edge sits in crowded shorts and event dates: Treasuries, oil, Nvidia's December hearings, HBM over NAND",
+   "tickers": [
+    {
+     "t": "SKHY",
+     "pct": 6.6610878661087805
+    },
+    {
+     "t": "SNDK",
+     "pct": 5.236644798500468
+    },
+    {
+     "t": "CL",
+     "pct": 0.1577669902912566
+    },
+    {
+     "t": "XLE",
+     "pct": 0.8918436841251778
+    },
+    {
+     "t": "SPX",
+     "pct": 0.647345868236884
+    },
+    {
+     "t": "QQQ",
+     "pct": 1.0998632851503047
+    }
+   ]
+  },
+  {
    "id": "2026-11-30-0643-must",
    "run": "2026-11-30-0643",
    "kind": "must",
@@ -1057,5 +1182,5 @@
    ]
   }
  ],
- "updatedAt": "2026-11-30T14:43:22.503Z"
+ "updatedAt": "2026-12-01T00:52:45.775Z"
 }
