@@ -2,6 +2,90 @@
  "schema": "brief-index/2",
  "briefs": [
   {
+   "id": "2026-12-03-1102-must",
+   "run": "2026-12-03-1102",
+   "kind": "must",
+   "title": "Must-know",
+   "file": "briefs/2026-12-03-1102-must.json",
+   "generatedAt": "2026-12-03T19:02:30.505Z",
+   "slot": "11:02 AM",
+   "count": 0,
+   "newCount": 0,
+   "dirs": {
+    "up": 0,
+    "down": 0,
+    "mixed": 0
+   },
+   "headline": null,
+   "tickers": []
+  },
+  {
+   "id": "2026-12-03-1102-setups",
+   "run": "2026-12-03-1102",
+   "kind": "setups",
+   "title": "Setups to research",
+   "file": "briefs/2026-12-03-1102-setups.json",
+   "generatedAt": "2026-12-03T19:02:30.505Z",
+   "slot": "11:02 AM",
+   "count": 1,
+   "newCount": 0,
+   "dirs": {
+    "up": 1,
+    "down": 0,
+    "mixed": 0
+   },
+   "headline": "Shift in market mood",
+   "tickers": [
+    {
+     "t": "SPX",
+     "pct": -0.06296225237324259
+    }
+   ]
+  },
+  {
+   "id": "2026-12-03-1102-alpha",
+   "run": "2026-12-03-1102",
+   "kind": "alpha",
+   "title": "Alpha board",
+   "file": "briefs/2026-12-03-1102-alpha.json",
+   "generatedAt": "2026-12-03T19:02:30.505Z",
+   "slot": "11:02 AM",
+   "count": 5,
+   "newCount": 0,
+   "dirs": {
+    "up": 2,
+    "down": 0,
+    "mixed": 3
+   },
+   "headline": "Edge sits in crowded shorts and event dates: Treasuries, oil, Nvidia's December hearings, HBM over NAND",
+   "tickers": [
+    {
+     "t": "SKHY",
+     "pct": 5.860861622773647
+    },
+    {
+     "t": "SNDK",
+     "pct": 11.813034306650385
+    },
+    {
+     "t": "CL",
+     "pct": -2.4485573054374017
+    },
+    {
+     "t": "XLE",
+     "pct": -0.7620993086109357
+    },
+    {
+     "t": "SPX",
+     "pct": -0.06296225237324259
+    },
+    {
+     "t": "QQQ",
+     "pct": 0.7069312280491155
+    }
+   ]
+  },
+  {
    "id": "2026-12-03-0602-must",
    "run": "2026-12-03-0602",
    "kind": "must",
@@ -1602,5 +1686,5 @@
    ]
   }
  ],
- "updatedAt": "2026-12-03T14:02:31.084Z"
+ "updatedAt": "2026-12-03T19:02:30.505Z"
 }
